@@ -22,6 +22,19 @@ Salin URL berikut untuk digunakan pada aplikasi yang mendukung custom blocklist:
 ```text
 https://raw.githubusercontent.com/evozifans/judolguard-blocklists/main/blocklist/judol-guard.txt
 ```
+## Informasi Pembaruan
+
+Blocklist pada repositori ini diperbarui secara berkala setiap **24 jam sekali**.
+
+Untuk mendapatkan pembaruan secara *real-time* dan perlindungan yang lebih optimal, pengguna disarankan menggunakan **FysoraDNS (`dns.zfysora.com`)**.
+
+Pengguna FysoraDNS mendapatkan prioritas dalam memperoleh pembaruan daftar blokir terbaru tanpa harus menunggu jadwal pembaruan repositori berikutnya.
+
+Untuk panduan konfigurasi dan pengaturan FysoraDNS, silakan kunjungi:
+
+➡️ **[Panduan Pengaturan FysoraDNS](https://zfysora.com/dns-settings)**
+
+
 
 ## Penggunaan
 
