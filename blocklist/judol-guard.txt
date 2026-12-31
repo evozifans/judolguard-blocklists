@@ -1,7 +1,7 @@
 # Judol Guard Blocklist
 # Auto-generated. Compatible with AdGuard Home, Pi-hole, and other DNS resolvers.
-# Generated at: 2026-12-31 06:42:27 GMT+7
-# Total domains: 26774
+# Generated at: 2027-01-01 06:42:30 GMT+7
+# Total domains: 26838
 0-ly.buzz
 00.queh4.365-bet10.com
 006.cantikbunda.com
@@ -1001,6 +1001,7 @@
 66kbet444y.cc
 66kbetk4.com
 67902032.com
+67toto.staticx20b6v978.site
 68664.slotsgames.wang
 68bh3azwbe.rtp-sohibslot.com
 68bundatoto.site
@@ -1130,6 +1131,7 @@
 81-pasti-gacor.w1nc.my.id
 813betmax.com
 818.pwkslot.link
+818togel.co
 81bet77br.com
 8223.official-pg-mahjong.com
 828lanpm7g.istana-rtp.store
@@ -1385,6 +1387,7 @@ acebet.co
 acebet.com
 acedbetcasino.com
 aceh.dewitogelidr.com
+acehtogel.co
 aceslot2.nengshoutool.com
 acetot0888n.bet
 acetot0888p.bet
@@ -2051,6 +2054,7 @@ alexistogeljp.com
 alexistogelmhp.com
 alexistogelogin-com.cdn.ampproject.org
 alexistogelogin.com
+alexistogelorange.com
 alexistogelpro.com
 alexistogelxd-site.cdn.ampproject.org
 alexistoto.beauty
@@ -2873,6 +2877,7 @@ apigacor88.blog
 apigacor88.com
 apigacor88.life
 apigacor88ab.com
+apigacor88bocor.com
 apigacor88cepat.com
 apigacor88cfd.com
 apigacor88cia.store
@@ -3429,6 +3434,7 @@ badakslot123.com
 badanpengawaslot.org
 bafkreibk3covs5ltyqxa272uodhculbr6kea6betidfwy3ajsav2vjzyum.ipfs.dweb.link
 bafkreibk3covs5ltyqxa272uodhculbr6kea6betidfwy3ajsav2vjzyum.ipfs.nftstorage.link
+bag.zeustecho.com
 baginda.alternatifairtogel.net
 baginda168.com
 bagong.alexistogel-start.com
@@ -4835,6 +4841,7 @@ brewoktoto.store
 brewoktoto2d.online
 brewoktoto3d.store
 brewoktoto4d.store
+brewoktotoplus.xyz
 bri4daccess.com
 bri62-rtp.xyz
 briardklub.dk
@@ -4873,6 +4880,7 @@ bs88vip.com
 bsdslotvice.com
 bsgacorvip27.pages.dev
 bt62.baby
+btcslots88.org
 bts5.logopasticair.com
 btsu3s47.com
 btwxj.qbetcasino-online.com
@@ -5077,6 +5085,7 @@ cantiktoto.com
 cantiktoto4d.com
 cantiktoto4d.com.lan
 cantiktotodi.xyz
+cantiktotokips.site
 cantonatoto.com
 cantonatotoajap.com
 cantonatotoalip.com
@@ -5299,6 +5308,7 @@ casinostat.org
 casinosuperspin.com
 casinotructuyenchatluong.com
 casinoua.club
+casinoupright.com
 casinoutaninsttning.net
 casinova.com
 casinowanabet.es
@@ -5522,6 +5532,7 @@ ciasaktiv1.com
 cicijtu-qz.xyz
 cidori8.dafatoto.lol
 cikaslotdragon.com
+cikaslotmoment3.lat
 cikaslotmoment5.lat
 cimadiamante.com.mx
 cina777.com
@@ -6178,6 +6189,7 @@ data.gaduntototogel.com
 data.idamantotohard10.digital
 data.mawarevent.com
 data.nyaitotomacau.com
+data.sitotositusmacau4d.com
 data.sumbawatotomacau.com
 data.togelsdyhariini.com
 data1.omegabet.online
@@ -6303,6 +6315,7 @@ de.surebet.com
 de.zeus-wiki.uni-konstanz.de
 de1.0slot.trade
 de1x0gy.com
+de2x8wplt5.wetogelku.xyz
 de4ertp2vqlc5.cloudfront.net
 dealer.olxkabellll.com
 dealer.olxkabelllll.com
@@ -6781,6 +6794,7 @@ dnatoto-in.cfd
 dnatoto-jet.com
 dnatoto-nitro.com
 dnatoto-rapid.com
+dnatoto-rush.com
 dnhilsaribu.dewa1000mantepp.com
 dns.akbxr.com
 do.1xbet.com
@@ -7272,6 +7286,7 @@ esbet654.com
 escobartoto.info
 escobartotokita.com
 eslot.micropasts.org
+eslot200.com
 eslotcuan.com
 eslotofficial.com
 esmelearning.com
@@ -7290,6 +7305,7 @@ et.arab-casino-bonuses.com
 et.casinobonuscenter.com
 et.qatarcasinobonuses.com
 et.usa-casino-online.com
+etbgfdn.qbetcasino-online.com
 eternal.hatoribetlegend.com
 eternarings.com
 ethgacorrr.com
@@ -7532,6 +7548,7 @@ fgacor200.com
 fgacor200.net
 fgdg.alternatifairtogel.net
 fghewy4v01.wifi818.com
+fgqvswnt.gengtoto47lqr.com
 fhwlcs.qbetcasino-online.com
 fi-bet77.online
 fi.usa-casino-online.com
@@ -7597,6 +7614,7 @@ flokitoto0217.world
 flokitoto777.dev
 flokitotoapeka.com
 flowhub818.org
+fls-fe.bandartogel88
 fls-fe.dhltoto
 fls-fe.rogtoto
 fluxslots.ca
@@ -7946,6 +7964,7 @@ gacor96ocer.xyz
 gacor96us.sbs
 gacor99-vip.xyz
 gacoragam69.com
+gacorapk.co
 gacorapp1.cc
 gacorapp1.net
 gacorappapih5.co
@@ -8306,13 +8325,16 @@ geng84132.com
 gengbola.site
 gengtoto.com
 gengtoto127.com
+gengtoto47lqr.com
 gengtoto60.com
 gengtoto72mrx.com
 gengtoto82.com
+gengtoto9o51683.com
 gengtototr3n7.com
 genius-live-player-production.betstream.betgenius.com
 genslot.it.com
 gentingbetresmi.org
+gentoto.id
 genz-teslatoto.com
 geraytogel.net
 gerbangjudigacor.org
@@ -9537,6 +9559,7 @@ imbaslot.ai
 imbaslot.bet
 imbaslot.com
 imbaslot.courses
+imbaslot.dev
 imbaslot.forsale
 imbaslot.irish
 imbaslot.media
@@ -10530,6 +10553,7 @@ judolbet88epo.xyz
 judolbet88lap.com
 judolbet88lcu.xyz
 judolbet88qri.com
+judolbet88rae.xyz
 judolbet88ram.com
 judolbet88ris.xyz
 judolbet88sam.xyz
@@ -11201,6 +11225,7 @@ koitotomas.com
 koitotomine.com
 koitotooke.com
 koitotoonline.com
+koitotosanta.com
 koitotositustoto4d.quora.com
 koitotosukses.com
 koitototeman.com
@@ -11970,6 +11995,7 @@ link3.bobaluck.com
 link3.duniaslot77apk.com
 link3.happyslotpo.com
 link3.kacawd.land
+link3.mainroyal22.com
 link3.nagarp02.lol
 link3.rtpgo55.com
 link3.senyumtoto-vip.com
@@ -12277,6 +12303,7 @@ lk7.com
 lk777-552mt.zeuset.com
 lk777-hp.zeuset.com
 lk777k.zeuset.com
+lkbb1ebt.pulitoto4f6cq.com
 lkhi.betreuungsboerse.net
 lkys.pro
 llxzn0t42h.rtpnasahokicuan.com
@@ -12475,15 +12502,18 @@ logototo.com
 logototo.net
 logototonet.com
 loh.demooslot.com
+lohanslot-image.com
 lohanslot.com
 lohanslot.org
 lohanslot.store
+lohanslot1.com
 lokceriabet.xyz
 loket88.id
 lol.olxslot23.life
 loldragon222.com
 lolipop.republiksurga11.com
 lombatogel.net
+lomboktoto.biz.id
 lomboktoto2.wordpress.com
 lomboktotoofficial.wordpress.com
 lomgshwemx.rtp-sohibslot.com
@@ -12724,6 +12754,7 @@ lxsu5drm0q.caripttogelnew.com
 lxtoto-link.xyz
 lxtotogroup.xtgem.com
 lyr5k4bco2.uang688.com
+lyueq.qbetcasino-online.com
 lyuv.qbetcasino-online.com
 lzdkicaugacor.online
 lzebegeb7c.caritvtogel.vip
@@ -13118,6 +13149,7 @@ main.kesurga99.com
 main.linkmultibet88.com
 main.m4dasli.com
 main.nagahoki88-pro.ink
+main.nagawinakurat.com
 main.paitogelkaya.net
 main.pake-dumaitoto.com
 main.pgslotdemofreespin.co
@@ -14580,6 +14612,7 @@ musicariumvalladolid.com
 muslimahmerican.com
 mustangdefenceacademy-com.agustoto.xyz
 muveloq.vip
+mvcxzqh.qbetcasino-online.com
 mvp7.linkrupiah.bet
 mvp789-navi.com
 mvp789.com
@@ -16295,6 +16328,7 @@ pezb8oqbod.wakandaslots.com
 pf8eyswl19.trik-nasa.xyz
 pflege-betreuung-ortenau.de
 pfrgiozys.qbetcasino-online.com
+pg-slot-vip.kemenparekraf.go.id
 pg-soft-slots.com
 pg-static.casinomobule.com
 pg-toto.com
@@ -16671,6 +16705,7 @@ playing-fastotox16-online.cdn.ampproject.org
 playmahjongways.com
 playmaxwin303.com
 playmember4d.com
+playnostopcasinos.ing
 playolxtoto.com
 playon3dbet25.xyz
 playrainbet.com
@@ -17028,7 +17063,9 @@ probet88-x-royal123-035.patriothomes-texas.com
 probetcf.wandersonsilva8718.com
 probewokwin.com
 procladebetica.org
+prod-slot-ge-panther.crashboxservice.com
 prod-slot-ge-sc-great-blue.crashboxservice.com
+prod-slot-panther.crashboxjoy.com
 prod.ambslot-api.com
 prod.events.slots1.data.bagelcode.com
 prod.momentotooa.com
@@ -17468,6 +17505,7 @@ qxfrynaw.qbetcasino-online.com
 qxikndo.qbetcasino-online.com
 qxwajan.info
 qy8bet.online
+qzrfvlphbu.qbetcasino-online.com
 qzwabje.qbetcasino-online.com
 r.news4.bcasino.com
 r0sfhxkhc4.nasa-toto.com
@@ -17565,6 +17603,7 @@ rajalangit77-x-koitoto-028.shivsagargranite.com
 rajampoarm.com
 rajanih-totoamp1.com
 rajanyaotpgacor.site
+rajanyaslotgacor.co
 rajapanda88.company
 rajapanen3.gacor-rajapanen.info
 rajapanen3.slark.vip
@@ -18077,6 +18116,8 @@ royalxcasinoapps.com.pk
 rozok.asia200pg.vip
 rp123.h6r0e3u8bc.com
 rp55.com
+rp55.maxwin.edu.pl
+rp55casino.com
 rp55csbet.com
 rp55info.com
 rp66v3.com
@@ -18520,6 +18561,7 @@ rtpxz.com
 rtpyoga26.fit
 rtpyutogelakurat3.org
 rtpzeus138bola.com
+rtvliveslot.id
 rtzz.fvef2442.com
 rtzz.smgh5712.com
 rtzz.ufku8512.com
@@ -18976,6 +19018,7 @@ seduniatoto-sejati.com
 seduniatoto.global
 seduniatoto.net
 seduniatoto.org
+seduniatoto22.com
 seduniatotoakses.com
 seduniatotoasli.com
 seduniatotogas.com
@@ -19445,6 +19488,7 @@ situs.olxtoto-nilai.com
 situs.olxtotoanti.com
 situs.outtdoortrip.xyz
 situs.piontogel-terpercaya.com
+situs.pusatlinktoto12.com
 situs.qqpluzasia88.com
 situs.rajatogelresmi.us.com
 situs.resmi-alexiskuat.com
@@ -19968,6 +20012,7 @@ slotdemoutama.com
 slotdemox500-org.cdn.ampproject.org
 slotdemox500.org
 slotdemoxo.com
+slotdepoqris.net
 slotdeposit1000.site
 slotdeposit10k.site
 slotdewa99e.com
@@ -19988,6 +20033,7 @@ slotenwinkel.be
 slotering-cfd.cdn.ampproject.org
 slotessentials.com
 slotexplorer.com
+slotfavorit.co
 slotfb.com
 slotfbjepeh1.com
 slotfbpekalongan14.skin
@@ -20009,6 +20055,7 @@ slotgacor2-monarch--amp-com.cdn.ampproject.org
 slotgacor2.monarch-amp.com
 slotgacor77.b-cdn.net
 slotgacor777.site
+slotgacorbasis.co
 slotgacorbtc.club
 slotgacorcahaya.com
 slotgacorcitibet88.site
@@ -20077,6 +20124,7 @@ slotkado.com
 slotkangku.com
 slotkangtoto.co
 slotkencanaresmi.org
+slotking.bar
 slotking69.com
 slotking69r.com
 slotlab619.de
@@ -20255,6 +20303,7 @@ slottrack1366.de
 slottrack196.de
 slottrackerpro.de
 slotulous.com
+slotumcasino.co
 slotup88palingoke.com
 slotup88service.com
 slotutamabewokwin.cloud
@@ -21769,6 +21818,7 @@ tong998-superslot.com
 tongjiapi.slot-indo.com
 tongkat.tasenapi.xyz
 tongkatgacor.cfd
+tongtotoindo.com
 tonlots-r.gameninja.top
 tonybet.com
 tool.slothmeadow.org
@@ -22263,6 +22313,7 @@ totopaediseru.com
 totopaedislot.com
 totopaedizone.net
 totopandadesigns.com
+totopecahjuara.net
 totoplus4d.club
 totoproject.com
 totoraja227.com
@@ -22674,8 +22725,11 @@ ukleisuredirect.co.uk
 ukrspetsbeton.com.ua
 uksui.com
 uktotobaru.com
+uktotokmp.com
 uktotokuat.site
 uktotologin.com
+uktotorank.com
+uktotoresult.com
 ukvfxa.qbetcasino-online.com
 ulang.zorototobagus3.live
 ular-resmi.semogaman.com
@@ -23165,6 +23219,7 @@ vt784.com
 vt793.com
 vtdwcluhg.qbetcasino-online.com
 vtfbuqkib.flirtporn.com
+vtrolxtoto.com
 vugedtopx2.rtpkkp33.com
 vulkan-russiaslots.com
 vulkanrussia-slots.biz
@@ -23265,6 +23320,7 @@ wap.bajagacor.com
 wap.duasbf.sbobetbz.com
 wap.nettotohasil.xyz
 wap.nettotox5.com
+wap.nrc.toppgslotclub.com
 wap.ofxtwc.sbobetbz.com
 wap.play-vvip.com
 wap.sbobet.com
@@ -23329,6 +23385,7 @@ watitoto76.com
 watitoto76360.com
 watitoto98.com
 watitotocom.id
+watitototogel.co
 watoto-club.com
 watoxo.yijeodiki.life
 wave.jagoledak-top.com
@@ -23345,6 +23402,7 @@ wayang88.io
 wayangmantap.com
 wbototo.com
 wbslot-fd-2021.jgameapp.com
+wbslot-fd-8703.jgameapp.com
 wbslot-fd-na.tadagaming.com
 wbslot-fd.aes-playstar.com
 wbslot-fd.affluhub888.com
@@ -24581,6 +24639,7 @@ www.demoslot.com
 www.demoslotsfun.com
 www.der-betze-brennt.de
 www.desa-sungaiarfat.com
+www.dewatotobro.com
 www.dewi11.com
 www.dewi11.net
 www.dewi11.to
@@ -25037,6 +25096,7 @@ www.kijangtoto4d.com
 www.killerbetties.com
 www.kinfoitsolutions.com
 www.kingdom357.org
+www.kingslotcasino.com
 www.kipas899.us
 www.kirnazabete.com
 www.kisarantotowalau.net
@@ -26284,6 +26344,7 @@ xulmcvmu69.rajavgr.live
 xvt.cn-vip-worldcupbet.com
 xvt45efl.com
 xwee3zaugl.linkrtpgs99.com
+xwhuzn7ncv.lohan-slot.com
 xwswrtpo.svpcxkrgf.cc
 xxi.sultan188jawa.com
 xxtotoms.com
@@ -26343,6 +26404,7 @@ yixe55uaam.rtppaus188.org
 yjzz3r5dp5.istana8.net
 ykzechgwl.qbetcasino-online.com
 ymwinbet.com
+ynlfut.qbetcasino-online.com
 ynvfumbrd.qbetcasino-online.com
 yo-yo-slots-gift-code.dpboss.maharashtra.gov.in
 yocikyg5am.yumetotolov.com
@@ -26402,6 +26464,7 @@ yono-slots-andhar-bahar-big-win.dpboss.maharashtra.gov.in
 yono-slots-apk.en.softonic.com
 yono-slots-game-real-money.dpboss.maharashtra.gov.in
 yono-slots.dpboss.maharashtra.gov.in
+yonoslots.cfd
 yor.best-casino-bonus.rent
 yotogel.com
 yotogelok.com
@@ -26709,6 +26772,7 @@ zonatotomacau-com.cdn.ampproject.org
 zonawinhai.com
 zonder-cruks-casino-nl.co
 zone.spingacor.fun
+zooma18.casino
 zora4d-v2.com
 zora4d.mobi
 zoroprofesional.com
